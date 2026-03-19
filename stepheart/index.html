@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ステップハート | 丁寧・迅速・安いサービス</title>
+    <meta name="description" content="ステップハートは「丁寧」「迅速」「安い」をモットーに、お客様に最高のサービスを提供します。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-mesh">
+        <div class="mesh-blob blob-1"></div>
+        <div class="mesh-blob blob-2"></div>
+        <div class="mesh-blob blob-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header glass">
+        <div class="container header-container">
+            <h1 class="logo">StepHeart<span class="dot">.</span></h1>
+            <nav class="nav">
+                <a href="#features" class="nav-link">特徴</a>
+                <a href="#about" class="nav-link">私たちについて</a>
+                <a href="#contact" class="btn btn-outline btn-sm">お問い合わせ</a>
+            </nav>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu overlay -->
+    <div class="mobile-menu glass">
+        <button class="menu-close"><i class="fa-solid fa-xmark"></i></button>
+        <a href="#features" class="mobile-link">特徴</a>
+        <a href="#about" class="mobile-link">私たちについて</a>
+        <a href="#contact" class="btn btn-primary">お問い合わせ</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero section">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge glass-badge">✨ 新しいスタンダード</div>
+                <h2 class="hero-title">あなたの期待を超える<br><span class="text-gradient">最高のサービス</span>を。</h2>
+                <p class="hero-subtitle">ステップハートは、常にお客様に寄り添い、確かな満足をお届けします。丁寧・迅速・安いをモットーに。</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <span>今すぐ相談する</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">選ばれる<span class="text-gradient">3つの理由</span></h2>
+                <p class="section-desc">私たちがお客様に約束するコアバリュー</p>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card glass-card reveal delay-1">
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                    </div>
+                    <h3 class="card-title">丁寧</h3>
+                    <p class="card-text">細部までこだわり抜いた仕事で、確かな品質をお約束します。お客様の声に真摯に耳を傾けます。</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card glass-card reveal delay-2">
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                    </div>
+                    <h3 class="card-title">迅速</h3>
+                    <p class="card-text">スピード命。お客様をお待たせしないスムーズな対応とスピーディな納品を心がけています。</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card glass-card reveal delay-3 feature-highlight">
+                    <div class="highlight-badge">圧倒的コストパフォーマンス！</div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon highlight-icon">
+                            <i class="fa-solid fa-yen-sign"></i>
+                        </div>
+                    </div>
+                    <h3 class="card-title highlight-title">とにかく<span class="highlight-text">安い！</span></h3>
+                    <p class="card-text">無駄なコストを徹底的にカット。<br><strong style="color: var(--color-secondary); font-size: 1.1rem;">業界最安値クラス</strong>の驚きの価格でご提供します。他社とぜひ比べてみてください！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with the photo -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-wrapper glass-card reveal">
+                <div class="about-image-col">
+                    <div class="image-frame">
+                        <img src="niguma.jpg" alt="代表の顔写真" class="profile-img">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-content-col">
+                    <div class="badge glass-badge">About Us</div>
+                    <h2 class="section-title">真心を込めた<br><span class="text-gradient">サービスをご提供</span>します。</h2>
+                    <p class="about-text">
+                        はじめまして、ステップハートです。<br>
+                        私たちは「丁寧」「迅速」「安い」という3つの柱を大切にし、お客様の生活やビジネスをサポートしています。
+                        どんな小さなことでも、誠意を持って対応させていただきます。
+                    </p>
+                    <p class="about-text">
+                        皆様からのご相談を心よりお待ち申し上げております。
+                    </p>
+                    <div class="about-signature">
+                        <span class="sig-name">ステップハート 代表</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta section">
+        <div class="container reveal">
+            <div class="cta-inner glass-card gradient-border">
+                <div class="cta-content">
+                    <h2 class="cta-title">まずは<span class="text-white">無料</span>でお見積もり</h2>
+                    <p class="cta-text">どんな小さなことでも構いません。お気軽にご相談ください。</p>
+                    <form class="cta-form glass-form">
+                        <div class="input-group">
+                            <i class="fa-regular fa-envelope"></i>
+                            <input type="email" placeholder="メールアドレスを入力" class="calc-input" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>無料で相談する</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2 class="logo">StepHeart<span class="dot">.</span></h2>
+                <p class="footer-desc">常にお客様に寄り添い、確かな満足をお届けします。</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h3>Menu</h3>
+                    <a href="#features">特徴</a>
+                    <a href="#about">私たちについて</a>
+                </div>
+                <div class="link-group">
+                    <h3>Contact</h3>
+                    <a href="#contact">お問い合わせ</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Step Heart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
